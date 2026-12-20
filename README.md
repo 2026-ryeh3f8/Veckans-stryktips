@@ -1,16 +1,16 @@
-1 Newcastle - Aston Villa<br>
-2 Brentford - Liverpool<br>
-3 Manchester City - Ipswich<br>
+1 Liverpool - Tottenham<br>
+2 Manchester City - Hull<br>
+3 Leeds - Fulham<br>
 
-4 Fulham - Hull<br>
-5 Birmingham - Queens Park Rangers<br>
-6 Bristol City - Sheffield U<br>
+4 Bournemouth - Coventry<br>
+5 Burnley - Stoke<br>
+6 Derby - Lincoln<br>
 
-7 Derby - Stoke<br>
-8 Norwich - Portsmouth<br>
-9 Southampton - Bolton<br>
+7 Middlesbrough - Portsmouth<br>
+8 Norwich - Wolverhampton<br>
+9 Southampton - Blackburn<br>
 
-10 Swansea - West Ham<br>
-11 West Bromwich - Blackburn<br>
-12 Wrexham - Preston<br>
-13 Plymouth - Huddersfield<br>
+10 Wrexham - Queens Park Rangers<br>
+11 Leyton Orient - Notts County<br>
+12 Reading - Leicester<br>
+13 Wigan - Peterborough <br>
