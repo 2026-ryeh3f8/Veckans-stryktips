@@ -1,16 +1,16 @@
-1 Liverpool - Tottenham<br>
-2 Manchester City - Hull<br>
-3 Leeds - Fulham<br>
+1 Newcastle - Manchester City<br>
+2 Hull - Liverpool<br>
+3 Everton - Sunderland<br>
 
-4 Bournemouth - Coventry<br>
-5 Burnley - Stoke<br>
-6 Derby - Lincoln<br>
+4 Fulham - Brighton<br>
+5 Tottenham - Bournemouth<br>
+6 Ipswich - Brentford<br>
 
-7 Middlesbrough - Portsmouth<br>
-8 Norwich - Wolverhampton<br>
-9 Southampton - Blackburn<br>
+7 Blackburn - Birmingham<br>
+8 Cardiff - Millwall<br>
+9 Charlton - Southampton<br>
 
-10 Wrexham - Queens Park Rangers<br>
-11 Leyton Orient - Notts County<br>
-12 Reading - Leicester<br>
-13 Wigan - Peterborough <br>
+10 Lincoln - West Bromwich<br>
+11 Stoke - Wrexham<br>
+12 Preston - Derby<br>
+13 West Ham - Norwich<br>
